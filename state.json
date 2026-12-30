@@ -1732,9 +1732,9 @@
   },
   "fetch_fail": {
     "pwc": 0,
-    "deloitte": 0,
-    "kpmg": 35,
-    "ey": 0,
+    "deloitte": 1,
+    "kpmg": 36,
+    "ey": 1,
     "kacpta_tax": 0
   }
 }
